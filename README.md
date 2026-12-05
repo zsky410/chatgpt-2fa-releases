@@ -1,4 +1,4 @@
-# ChatGPT · Đổi 2FA — Windows
+# ChatGPT · Quản lý tài khoản — Windows
 
 [**Tải phiên bản mới nhất**](https://github.com/zsky410/chatgpt-2fa-releases/releases/latest)
 
@@ -7,9 +7,23 @@
 3. Mở **Tool.exe** ở thư mục gốc; giữ nguyên thư mục `versions` và các tệp đi kèm.
 
 Không cần cài Python hoặc kích hoạt license. Có nhập một/nhiều tài khoản, file,
-bảng trạng thái trực tiếp, Log Console và xuất `Email|Pass|TOTP_mới`.
-Cột TOTP mới trong file nhập để trống; tool nhận khóa mới do OpenAI cấp.
-Mật khẩu tài khoản được giữ nguyên.
+bảng trạng thái trực tiếp và Log Console.
+
+## Chức năng từ 1.2.0
+
+- Kiểm tra gói, hạn gói, usage còn và lượt reset.
+- Đổi 2FA và xác minh khóa mới; giữ nguyên mật khẩu tài khoản.
+- Đăng xuất các thiết bị; cột Đăng xuất hiển thị **Hoàn tất** khi yêu cầu thành công.
+- Nhập đúng ba cột `Email|Pass|TOTP`. Khóa mới thay vị trí khóa cũ sau khi xác minh;
+  không thêm cột TOTP mới vào file nhập.
+- Một nút **Xuất kết quả** mở form chọn **TXT / CSV** và các trường cần xuất.
+  Mặc định **Email, Pass, 2FA**; chọn thêm **Gói, Hạn gói, Usage còn, Reset,
+  Trạng thái**. Có xem trước, xuất toàn bộ danh sách gồm cả tài khoản lỗi.
+- Với lượt đổi chưa xác nhận, cột 2FA trong file xuất để trống. Tài khoản Free
+  không bị đánh dấu thiếu dữ liệu do không có hạn thuê bao/quota trả phí.
+
+TXT mặc định có thể nhập lại vào tool. CSV có tiêu đề và UTF-8 BOM; các file chọn
+thêm trường dùng làm báo cáo. Pass/2FA xuất dạng văn bản theo trường đã chọn.
 
 ## Cập nhật
 
