@@ -2,12 +2,11 @@
 
 [**Tải phiên bản mới nhất**](https://github.com/zsky410/chatgpt-2fa-releases/releases/latest)
 
-1. Tải file có đuôi **-portable.zip** trong Assets.
-2. Giải nén toàn bộ vào một thư mục của bạn.
-3. Mở **Tool.exe** ở thư mục gốc; giữ nguyên thư mục `versions` và các tệp đi kèm.
+Từ phiên bản 1.3.0, tải file **-setup.exe** trong Assets, chạy bộ cài rồi mở
+**ChatGPT 2FA** từ menu Start. Bộ cài có sẵn Python và các thư viện.
 
-Không cần cài Python hoặc kích hoạt license. Có nhập một/nhiều tài khoản, file,
-bảng trạng thái trực tiếp và Log Console.
+Với bản phát hành dạng ZIP, giải nén cả gói rồi mở **Tool.exe** ở thư mục gốc.
+Nếu app đang dùng có nút **Cập nhật**, bạn có thể nâng cấp ngay trong app.
 
 ## Thay đổi 1.2.1
 
@@ -43,8 +42,8 @@ Tool kiểm tra chữ ký gói, thử runtime mới và giữ bản trước n�
 Checkpoint nằm tại `%LOCALAPPDATA%\ChatGPT2FA`, được giữ qua các lần cập nhật.
 
 File **-update.zip** và **update.json** dành cho bộ cập nhật trong tool.
-Các gói có SHA256 và chữ ký Ed25519 của nhà phát hành. Đây không phải chữ ký
-Authenticode bằng chứng chỉ Windows; exe hiện chưa có chứng chỉ code signing.
+Tool xác thực gói cập nhật bằng chữ ký Ed25519. `SHA256SUMS.txt` có mã băm của
+các file phát hành. File cài `.exe` hiện chưa ký Authenticode.
 
 ## Kiểm chứng
 
@@ -52,5 +51,5 @@ Bản x64 hướng tới Windows 10/11. Build và kiểm tra thực hiện dư�
 chưa xác minh trực tiếp trên Windows native. Không yêu cầu tắt phần mềm bảo vệ.
 Các kiểm tra phát triển dùng dữ liệu giả và không đổi MFA tài khoản thật.
 
-Repository này chỉ dùng phát hành binary và hướng dẫn. Giấy phép các thành phần
-được giữ trong `LICENSES` bên trong gói portable.
+Repository này dùng để phát hành binary và hướng dẫn. Giấy phép thư viện nằm
+trong `LICENSES` của runtime đi kèm bộ cài hoặc gói ZIP.
