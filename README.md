@@ -9,6 +9,16 @@
 Không cần cài Python hoặc kích hoạt license. Có nhập một/nhiều tài khoản, file,
 bảng trạng thái trực tiếp và Log Console.
 
+## Thay đổi 1.2.1
+
+- Nhận thêm `Email---Pass---TOTP` qua ô dán, file và CLI; giữ nguyên mật khẩu.
+  File xuất mặc định vẫn dùng `Email|Pass|TOTP`.
+- Xử lý bước chọn workspace Business sau mật khẩu/TOTP và giữ đúng workspace
+  khi đọc gói/usage, kể cả khi workspace Free là mặc định.
+- Chọn Business khi có đúng một lựa chọn Business, hoặc chọn workspace duy nhất
+  do OpenAI cung cấp. Nhiều lựa chọn chưa rõ báo `workspace_selection_required`;
+  SSO/CAPTCHA vẫn cần xác minh theo yêu cầu.
+
 ## Chức năng từ 1.2.0
 
 - Kiểm tra gói, hạn gói, usage còn và lượt reset.
